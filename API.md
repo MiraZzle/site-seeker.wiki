@@ -138,7 +138,3 @@ export const schema = new GraphQLSchema({
     }
   }
   ```
-
----
-
-This schema allows efficient querying of website records and crawl results, making it easy to manage and visualize data in the application. Let me know if you need any further clarifications or modifications!
